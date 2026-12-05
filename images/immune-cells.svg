@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t1">
+  <title id="t1">수지상세포가 종양 항원을 T세포에 제시하는 모식도</title>
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0f2fe"/><stop offset="1" stop-color="#ede9fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg1)"/>
+  <!-- dendritic cell -->
+  <circle cx="200" cy="200" r="90" fill="#7dd3fc" stroke="#0369a1" stroke-width="3"/>
+  <circle cx="200" cy="200" r="40" fill="#0369a1" opacity="0.85"/>
+  <g stroke="#0369a1" stroke-width="5" stroke-linecap="round">
+    <line x1="130" y1="130" x2="100" y2="100"/>
+    <line x1="270" y1="130" x2="300" y2="100"/>
+    <line x1="130" y1="270" x2="100" y2="300"/>
+    <line x1="270" y1="270" x2="300" y2="300"/>
+  </g>
+  <text x="200" y="330" font-family="Malgun Gothic, sans-serif" font-size="20" text-anchor="middle" fill="#0c4a6e">수지상세포 (cDC1)</text>
+  <!-- antigen -->
+  <g fill="#f97316" stroke="#9a3412" stroke-width="2">
+    <polygon points="330,160 345,175 330,190 315,175"/>
+    <polygon points="360,200 375,215 360,230 345,215"/>
+  </g>
+  <text x="352" y="150" font-family="Malgun Gothic, sans-serif" font-size="16" text-anchor="middle" fill="#9a3412">종양 항원</text>
+  <!-- arrow -->
+  <path d="M300 200 L420 200" stroke="#475569" stroke-width="4" fill="none" marker-end="url(#arr)"/>
+  <defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+  <text x="360" y="186" font-family="Malgun Gothic, sans-serif" font-size="15" text-anchor="middle" fill="#334155">CARM1 억제 시</text>
+  <!-- T cell -->
+  <circle cx="500" cy="200" r="70" fill="#fdba74" stroke="#c2410c" stroke-width="3"/>
+  <text x="500" y="196" font-family="Malgun Gothic, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#7c2d12">CD8</text>
+  <text x="500" y="222" font-family="Malgun Gothic, sans-serif" font-size="18" text-anchor="middle" fill="#7c2d12">T세포 활성화</text>
+  <text x="500" y="330" font-family="Malgun Gothic, sans-serif" font-size="18" text-anchor="middle" fill="#7c2d12">항암 면역 반응 증가</text>
+</svg>

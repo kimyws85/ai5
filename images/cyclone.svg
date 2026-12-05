@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t3">
+  <title id="t3">열대 저기압과 예보 리드타임 모식도</title>
+  <defs>
+    <radialGradient id="bg3" cx="0.5" cy="0.5" r="0.7">
+      <stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#0f172a"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg3)"/>
+  <g fill="none" stroke="#93c5fd" stroke-width="6" stroke-linecap="round" opacity="0.9">
+    <path d="M200 200 C 200 150, 260 140, 280 180"/>
+    <path d="M200 200 C 250 200, 260 260, 210 270"/>
+    <path d="M200 200 C 150 210, 140 150, 190 130"/>
+  </g>
+  <circle cx="200" cy="200" r="16" fill="#fde68a"/>
+  <g fill="none" stroke="#60a5fa" stroke-width="2" opacity="0.5">
+    <circle cx="200" cy="200" r="60"/><circle cx="200" cy="200" r="100"/><circle cx="200" cy="200" r="140"/>
+  </g>
+  <g font-family="Malgun Gothic, sans-serif" fill="#e0f2fe">
+    <text x="420" y="130" font-size="22" font-weight="bold" text-anchor="middle">AI 예보</text>
+    <text x="420" y="162" font-size="16" text-anchor="middle">약 1일 추가 리드타임</text>
+    <rect x="330" y="200" width="200" height="22" rx="11" fill="#334155"/>
+    <rect x="330" y="200" width="200" height="22" rx="11" fill="#38bdf8"/>
+    <text x="330" y="250" font-size="15">기존 예보</text>
+    <rect x="330" y="262" width="260" height="22" rx="11" fill="#334155"/>
+    <rect x="330" y="262" width="260" height="22" rx="11" fill="#22d3ee"/>
+    <text x="330" y="312" font-size="15">AI 예보 (WeatherNext Cyclones)</text>
+  </g>
+</svg>

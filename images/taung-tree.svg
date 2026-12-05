@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t2">
+  <title id="t2">인류 진화 계통도 개념 모식도</title>
+  <rect width="640" height="400" fill="#ecfdf5"/>
+  <g stroke="#065f46" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M320 370 L320 250"/>
+    <path d="M320 250 L150 150"/>
+    <path d="M320 250 L320 120"/>
+    <path d="M320 250 L490 150"/>
+    <path d="M150 150 L110 60"/>
+    <path d="M150 150 L190 60"/>
+  </g>
+  <g fill="#10b981" stroke="#065f46" stroke-width="2">
+    <circle cx="320" cy="370" r="10"/>
+    <circle cx="320" cy="250" r="10"/>
+    <circle cx="150" cy="150" r="12"/>
+    <circle cx="320" cy="120" r="12"/>
+    <circle cx="490" cy="150" r="12"/>
+    <circle cx="110" cy="60" r="10"/>
+    <circle cx="190" cy="60" r="10"/>
+  </g>
+  <g font-family="Malgun Gothic, sans-serif" font-size="17" fill="#064e3b" text-anchor="middle">
+    <text x="320" y="396">공통 조상</text>
+    <text x="150" y="132">표본 A</text>
+    <text x="320" y="102">Taung 아이 (약 300만 년 전)</text>
+    <text x="490" y="132">표본 B</text>
+    <text x="110" y="44">계통 1</text>
+    <text x="190" y="44">계통 2</text>
+  </g>
+  <text x="320" y="30" font-family="Malgun Gothic, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#064e3b">여러 계통이 함께 존재했을 가능성</text>
+</svg>
