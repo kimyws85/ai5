@@ -3,173 +3,289 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>최신 과학 읽기 · 논문으로 보는 2026년 연구</title>
-  <meta name="description" content="2026년에 발표된 과학 논문 세 편을 쉽게 풀어 설명합니다.">
+  <title>커피 가이드 · 커피 종류와 맛 특징, 메뉴</title>
+  <meta name="description" content="커피 종류별 특징, 맛의 특징, 원두 산지별 맛, 메뉴를 한눈에 보는 커피 가이드입니다.">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/coffee.css">
 </head>
 <body>
 
-<header class="site-header">
+<nav class="site-nav" aria-label="메뉴">
   <div class="inner">
-    <span class="eyebrow"><i class="fa-solid fa-book-open"></i> 최신 과학 읽기</span>
-    <h1>논문으로 보는 2026년 최신 과학</h1>
-    <p>면역, 인류 진화, 기상 예보 분야에서 2026년에 발표된 연구를 골라, 무엇을 알아냈는지 쉬운 말로 정리했습니다. 각 주제마다 원문 논문의 서지 정보를 함께 실었습니다.</p>
+    <div class="brand"><i class="fa-solid fa-mug-hot"></i> 커피 가이드</div>
+    <ul>
+      <li><a href="#intro"><i class="fa-solid fa-house"></i> 소개</a></li>
+      <li><a href="#types"><i class="fa-solid fa-mug-saucer"></i> 커피 종류</a></li>
+      <li><a href="#flavor"><i class="fa-solid fa-droplet"></i> 맛 특징</a></li>
+      <li><a href="#beans"><i class="fa-solid fa-bean"></i> 원두 산지</a></li>
+      <li><a href="#menu"><i class="fa-solid fa-utensils"></i> 메뉴</a></li>
+      <li><a href="#tips"><i class="fa-solid fa-lightbulb"></i> 집에서 내리기</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="intro">
+  <div class="inner">
+    <div>
+      <span class="pill"><i class="fa-solid fa-bean"></i> 커피 입문 가이드</span>
+      <h1>같은 원두도 어떻게 내리느냐에 따라 맛이 달라집니다</h1>
+      <p>에스프레소, 아메리카노, 라떼, 핸드드립까지. 커피 종류마다 어떤 맛이 나는지, 내 입맛에 맞는 커피를 고르는 기준을 정리했습니다.</p>
+    </div>
+    <div>
+      <img src="images/coffee/roasted-beans.jpg" alt="흰 그릇에 담긴 볶은 커피 원두" width="1280" height="960">
+      <div class="credit">사진: MarkSweep, Wikimedia Commons (퍼블릭 도메인)</div>
+    </div>
   </div>
 </header>
 
-<nav class="toc" aria-label="목차">
-  <ul>
-    <li><a href="#immune"><i class="fa-solid fa-dna"></i> 항암 면역</a></li>
-    <li><a href="#evolution"><i class="fa-solid fa-bone"></i> 인류 진화</a></li>
-    <li><a href="#weather"><i class="fa-solid fa-hurricane"></i> AI 태풍 예보</a></li>
-    <li><a href="#summary"><i class="fa-solid fa-table-list"></i> 한눈에 보기</a></li>
-    <li><a href="#notes"><i class="fa-solid fa-circle-info"></i> 참고 사항</a></li>
-  </ul>
-</nav>
-
 <main>
 
-  <section class="intro" aria-labelledby="intro-title">
-    <h2 id="intro-title"><i class="fa-solid fa-flask"></i> 이 페이지는</h2>
-    <p>과학 뉴스는 빠르게 지나가지만, 그 바탕에는 동료 심사를 거친 논문이 있습니다. 이 페이지는 뉴스 보도를 출발점으로 삼아 논문의 저널, 발표 시점, DOI(디지털 객체 식별자)를 확인해 정리했습니다. 원문을 직접 읽고 싶다면 각 카드의 링크를 이용하세요.</p>
+  <!-- 커피 종류 -->
+  <section id="types" aria-labelledby="types-title">
+    <div class="section-head">
+      <h2 id="types-title"><i class="fa-solid fa-mug-saucer"></i> 커피 종류</h2>
+      <p>같은 에스프레소를 베이스로 해도 물이나 우유를 얼마나 넣느냐에 따라 전혀 다른 음료가 됩니다.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="thumb"><img src="images/coffee/espresso-cup.jpg" alt="회색 잔에 담긴 커피 한 잔" width="1280" height="1206" loading="lazy"></div>
+        <div class="body">
+          <h3><i class="fa-solid fa-fire"></i> 에스프레소</h3>
+          <div class="en">Espresso</div>
+          <p>고온·고압으로 곱게 간 원두를 짧은 시간에 추출한 진한 커피입니다. 모든 에스프레소 음료의 기본이 됩니다.</p>
+          <ul>
+            <li>적은 양(약 30ml)으로 진하고 농축된 맛</li>
+            <li>표면의 황갈색 크레마가 신선도의 기준</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src="images/coffee/small-coffee-cup.jpg" alt="작은 잔에 담긴 커피" width="1280" height="960" loading="lazy"></div>
+        <div class="body">
+          <h3><i class="fa-solid fa-mug-hot"></i> 아메리카노</h3>
+          <div class="en">Americano</div>
+          <p>에스프레소에 뜨거운 물을 더한 음료입니다. 에스프레소보다 가볍고 깔끔해서 커피 본연의 맛을 느끼기 좋습니다.</p>
+          <ul>
+            <li>물의 양으로 농도를 조절할 수 있음</li>
+            <li>산미와 쓴맛이 함께 드러나는 편</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb placeholder"><i class="fa-solid fa-mug-saucer"></i></div>
+        <div class="body">
+          <h3><i class="fa-solid fa-glass-water"></i> 카페라떼</h3>
+          <div class="en">Caffè Latte</div>
+          <p>에스프레소에 스팀 우유를 많이 넣은 음료입니다. 우유의 단맛과 고소함이 쓴맛을 부드럽게 감싸 줍니다.</p>
+          <ul>
+            <li>우유 비율이 높아 부드럽고 순한 맛</li>
+            <li>시럽이나 바닐라를 더하기 쉬움</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb placeholder"><i class="fa-solid fa-cloud"></i></div>
+        <div class="body">
+          <h3><i class="fa-solid fa-cloud"></i> 카푸치노</h3>
+          <div class="en">Cappuccino</div>
+          <p>에스프레소, 스팀 우유, 우유 거품을 대략 1:1:1 비율로 맞춘 음료입니다. 거품의 질감이 특징입니다.</p>
+          <ul>
+            <li>거품이 많아 향이 살짝 가볍게 느껴짐</li>
+            <li>진한 에스프레소 향이 입안에 남음</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb placeholder"><i class="fa-solid fa-filter"></i></div>
+        <div class="body">
+          <h3><i class="fa-solid fa-filter"></i> 핸드드립</h3>
+          <div class="en">Pour-over / Drip</div>
+          <p>분쇄한 원두에 뜨거운 물을 천천히 부어 필터로 내리는 방식입니다. 추출 조건을 세밀하게 바꿀 수 있습니다.</p>
+          <ul>
+            <li>산미와 과일 향이 선명하게 드러남</li>
+            <li>물 온도, 주입 속도로 맛을 조절</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb placeholder"><i class="fa-solid fa-snowflake"></i></div>
+        <div class="body">
+          <h3><i class="fa-solid fa-snowflake"></i> 콜드브루</h3>
+          <div class="en">Cold Brew</div>
+          <p>찬물에 원두를 12~24시간 담가 우려낸 커피입니다. 뜨거운 물로 내릴 때보다 산미와 쓴맛이 적습니다.</p>
+          <ul>
+            <li>부드럽고 달콤한 뒷맛</li>
+            <li>산미에 민감한 사람이 마시기 좋음</li>
+          </ul>
+        </div>
+      </article>
+    </div>
   </section>
 
-  <!-- 1. 항암 면역 -->
-  <article class="topic" id="immune">
-    <figure>
-      <img src="images/immune-cells.svg" alt="수지상세포가 종양 항원을 받아 CD8 T세포를 활성화하는 모식도. CARM1을 억제하면 이 과정이 강화된다." width="640" height="400" loading="lazy">
-      <figcaption>그림 1. 수지상세포(cDC1)가 종양 항원을 T세포에 제시하는 과정의 단순화된 모식도</figcaption>
-    </figure>
-    <div class="topic-body">
-      <span class="tag"><i class="fa-solid fa-dna"></i> 면역학 · 암 연구</span>
-      <h2>면역 세포의 '브레이크'를 풀면 항암 백신이 강해진다</h2>
-
-      <h3><i class="fa-solid fa-lightbulb"></i> 무엇을 알아냈나</h3>
-      <p>우리 몸의 면역 세포 중 수지상세포(dendritic cell)는 암세포 조각을 붙잡아 T세포에게 보여 주는 '안내자' 역할을 합니다. 이번 연구는 이 과정에서 CARM1이라는 후성유전학적 효소가 브레이크처럼 작동해, 수지상세포가 종양 항원을 제시하는 능력을 떨어뜨린다는 것을 보였습니다.</p>
-
-      <h3><i class="fa-solid fa-flask-vial"></i> 실험 결과</h3>
-      <ul>
-        <li>cDC1 수지상세포에서 CARM1을 제거하거나 억제하면 항원 제시와 T세포 활성화가 늘어났습니다.</li>
-        <li>생쥐 실험에서 신생항원(neoantigen) 기반 암 백신의 효과가 높아졌습니다.</li>
-        <li>사람의 골수 줄기세포에서 만든 수지상세포에서도 비슷한 경향이 관찰되었습니다.</li>
-      </ul>
-
-      <h3><i class="fa-solid fa-hand-holding-medical"></i> 왜 중요한가</h3>
-      <p>면역항암제가 모든 환자에게 잘 듣지 않는 이유 중 하나가 면역 반응을 충분히 끌어내지 못하는 데 있습니다. CARM1을 표적으로 삼으면 기존 치료제나 백신과 함께 쓰는 새로운 전략이 될 수 있습니다. 다만 현재는 동물 실험과 초기 세포 실험 단계이며, 사람에게 적용하려면 임상시험이 필요합니다.</p>
-
-      <div class="paper">
-        <div class="label"><i class="fa-solid fa-book"></i> 원문 논문</div>
-        <div class="title">The CARM1 epigenetic enzyme inhibits cross-presenting dendritic cell function in cancer immunity</div>
-        <dl>
-          <dt>저널</dt><dd>Science, 393, eaea1200 (2026)</dd>
-          <dt>발표일</dt><dd>2026년 7월 9일 (온라인 공개)</dd>
-          <dt>제1저자</dt><dd>Zhang 외 (Dana-Farber Cancer Institute 연구진 주도)</dd>
-          <dt>DOI</dt><dd><a href="https://doi.org/10.1126/science.aea1200" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> 10.1126/science.aea1200</a></dd>
-        </dl>
-      </div>
+  <!-- 맛 특징 -->
+  <section id="flavor" aria-labelledby="flavor-title">
+    <div class="section-head">
+      <h2 id="flavor-title"><i class="fa-solid fa-droplet"></i> 커피 종류별 맛 특징</h2>
+      <p>산미, 바디, 쓴맛, 단맛을 1~5점으로 나타낸 일반적인 경향입니다. 원두와 추출 조건에 따라 달라질 수 있습니다.</p>
     </div>
-  </article>
 
-  <!-- 2. 인류 진화 -->
-  <article class="topic" id="evolution">
-    <figure>
-      <img src="images/taung-tree.svg" alt="인류 진화 계통도 모식도. 공통 조상에서 여러 계통이 갈라져 나온 모습을 보여 준다." width="640" height="400" loading="lazy">
-      <figcaption>그림 2. 여러 계통이 동시에 존재했을 가능성을 나타낸 개념 모식도 (실제 계통 관계는 논문 원문 참고)</figcaption>
-    </figure>
-    <div class="topic-body">
-      <span class="tag teal"><i class="fa-solid fa-bone"></i> 고인류학</span>
-      <h2>300만 년 전 Taung 아이 화석이 인류 계통도를 다시 흔들다</h2>
-
-      <h3><i class="fa-solid fa-lightbulb"></i> 무엇을 알아냈나</h3>
-      <p>남아프리카 Taung에서 발견된 Taung 아이(Taung Child) 화석은 1924년 Australopithecus africanus의 대표 표본으로 알려져 왔습니다. 이번 연구는 이 화석의 나이를 약 296만~303만 년 전으로 추정했습니다. 또한 성장 패턴을 비교한 결과, 같은 종으로 묶여 있던 여러 성인 화석과 성장 방식이 맞지 않는다는 점을 발견했습니다.</p>
-
-      <h3><i class="fa-solid fa-magnifying-glass-chart"></i> 연구자들의 해석</h3>
-      <ul>
-        <li>뇌 발달의 차이를 근거로, 이 지역에 서로 다른 계통의 초기 인류가 함께 또는 차례로 살았을 가능성을 제기합니다.</li>
-        <li>Australopithecus africanus는 경계가 불분명한 분류군이라고 주장합니다.</li>
-        <li>화석 주변에서 나온 꽃가루 분석 결과, 현재의 Taung보다 습하고 숲이 많은 환경이었던 것으로 보입니다.</li>
-      </ul>
-
-      <h3><i class="fa-solid fa-triangle-exclamation"></i> 주의할 점</h3>
-      <p>이 연구는 새로운 종의 이름을 공식적으로 붙이지는 않았습니다. 일부 언론은 연구 결론을 더 강하게 소개했으므로, 기사 제목보다 원문의 표현을 기준으로 읽는 것이 좋습니다.</p>
-
-      <div class="paper teal">
-        <div class="label"><i class="fa-solid fa-book"></i> 원문 논문</div>
-        <div class="title">The Taung child and the biogeographic and palaeoclimatic drivers of southern African hominin diversity</div>
-        <dl>
-          <dt>저널</dt><dd>npj Palaeoecosystems (Nature Portfolio)</dd>
-          <dt>발표일</dt><dd>2026년 11월 5일 (온라인 공개)</dd>
-          <dt>제1저자</dt><dd>Gabriele Macho 연구진 (Vrije Universiteit Brussel)</dd>
-          <dt>DOI</dt><dd>논문 페이지에서 확인 (본 페이지에 DOI를 임의로 적지 않았습니다)</dd>
-        </dl>
+    <div class="flavor">
+      <div class="flavor-row">
+        <div class="flavor-name"><i class="fa-solid fa-fire"></i><span>에스프레소<span class="coffee-type">진하고 강함</span></span></div>
+        <div class="bar-group">
+          <div class="bar-item"><span class="bar-label">산미</span><div class="bar"><span style="width:60%"></span></div><span class="bar-score">3/5</span></div>
+          <div class="bar-item"><span class="bar-label">바디</span><div class="bar"><span style="width:100%"></span></div><span class="bar-score">5/5</span></div>
+          <div class="bar-item"><span class="bar-label">쓴맛</span><div class="bar"><span style="width:100%"></span></div><span class="bar-score">5/5</span></div>
+          <div class="bar-item"><span class="bar-label">단맛</span><div class="bar"><span style="width:40%"></span></div><span class="bar-score">2/5</span></div>
+        </div>
       </div>
-    </div>
-  </article>
-
-  <!-- 3. AI 태풍 예보 -->
-  <article class="topic" id="weather">
-    <figure>
-      <img src="images/cyclone.svg" alt="열대 저기압 위성 영상을 배경으로 AI 예보가 기존 예보보다 약 하루 먼저 경고를 낼 수 있음을 보여 주는 모식도." width="640" height="400" loading="lazy">
-      <figcaption>그림 3. 열대 저기압 예보에서 AI 모델이 확보하는 추가 리드타임(개념도)</figcaption>
-    </figure>
-    <div class="topic-body">
-      <span class="tag orange"><i class="fa-solid fa-hurricane"></i> 기상 · 인공지능</span>
-      <h2>AI 예보 모델, 열대 저기압을 하루 먼저 예측하다</h2>
-
-      <h3><i class="fa-solid fa-lightbulb"></i> 무엇을 알아냈나</h3>
-      <p>Google DeepMind가 개발한 WeatherNext Cyclones(WN-C) 모델은 열대 저기압의 진로, 강도, 크기 예측에서 기존 주요 운영 예보 시스템보다 약 하루 정도 긴 리드타임(예보 선행 시간)을 확보했다고 보고되었습니다. 연구팀은 이 모델이 3일 예보의 정확도를, 기존 모델이 2일 예보에서 내놓던 수준에 도달한다고 설명합니다.</p>
-
-      <h3><i class="fa-solid fa-gears"></i> 주목할 점</h3>
-      <ul>
-        <li>예보 모델의 코드와 가중치(weights)를 함께 공개해, 다른 연구자가 재현하고 검증할 수 있게 했습니다.</li>
-        <li>AI 모델은 예보관을 대체하기보다 예보관의 판단을 돕는 도구로 설명됩니다.</li>
-        <li>평가 기간에 대해서는 보도마다 차이가 있어, 원문에서 확인이 필요합니다.</li>
-      </ul>
-
-      <h3><i class="fa-solid fa-shield-halved"></i> 의미</h3>
-      <p>태풍 대피와 방재 준비에서 하루의 여유는 큰 차이를 만들 수 있습니다. 다만 보도자료와 언론 보도의 수치는 개발팀의 설명에 기반하므로, 독립된 기관의 검증 결과와 함께 보는 것이 바람직합니다.</p>
-
-      <div class="paper orange">
-        <div class="label"><i class="fa-solid fa-book"></i> 원문 논문</div>
-        <div class="title">Operational Tropical Cyclone Forecasting with AI</div>
-        <dl>
-          <dt>저널</dt><dd>Nature (2026)</dd>
-          <dt>발표일</dt><dd>2026년 8월 6일</dd>
-          <dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41586-026-10953-2" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> 10.1038/s41586-026-10953-2</a></dd>
-        </dl>
+      <div class="flavor-row">
+        <div class="flavor-name"><i class="fa-solid fa-mug-hot"></i><span>아메리카노<span class="coffee-type">깔끔하고 가벼움</span></span></div>
+        <div class="bar-group">
+          <div class="bar-item"><span class="bar-label">산미</span><div class="bar"><span style="width:60%"></span></div><span class="bar-score">3/5</span></div>
+          <div class="bar-item"><span class="bar-label">바디</span><div class="bar"><span style="width:60%"></span></div><span class="bar-score">3/5</span></div>
+          <div class="bar-item"><span class="bar-label">쓴맛</span><div class="bar"><span style="width:80%"></span></div><span class="bar-score">4/5</span></div>
+          <div class="bar-item"><span class="bar-label">단맛</span><div class="bar"><span style="width:20%"></span></div><span class="bar-score">1/5</span></div>
+        </div>
       </div>
+      <div class="flavor-row">
+        <div class="flavor-name"><i class="fa-solid fa-glass-water"></i><span>카페라떼<span class="coffee-type">부드럽고 고소함</span></span></div>
+        <div class="bar-group">
+          <div class="bar-item"><span class="bar-label">산미</span><div class="bar"><span style="width:40%"></span></div><span class="bar-score">2/5</span></div>
+          <div class="bar-item"><span class="bar-label">바디</span><div class="bar"><span style="width:60%"></span></div><span class="bar-score">3/5</span></div>
+          <div class="bar-item"><span class="bar-label">쓴맛</span><div class="bar"><span style="width:40%"></span></div><span class="bar-score">2/5</span></div>
+          <div class="bar-item"><span class="bar-label">단맛</span><div class="bar"><span style="width:60%"></span></div><span class="bar-score">3/5</span></div>
+        </div>
+      </div>
+      <div class="flavor-row">
+        <div class="flavor-name"><i class="fa-solid fa-cloud"></i><span>카푸치노<span class="coffee-type">거품과 진한 향</span></span></div>
+        <div class="bar-group">
+          <div class="bar-item"><span class="bar-label">산미</span><div class="bar"><span style="width:40%"></span></div><span class="bar-score">2/5</span></div>
+          <div class="bar-item"><span class="bar-label">바디</span><div class="bar"><span style="width:80%"></span></div><span class="bar-score">4/5</span></div>
+          <div class="bar-item"><span class="bar-label">쓴맛</span><div class="bar"><span style="width:60%"></span></div><span class="bar-score">3/5</span></div>
+          <div class="bar-item"><span class="bar-label">단맛</span><div class="bar"><span style="width:40%"></span></div><span class="bar-score">2/5</span></div>
+        </div>
+      </div>
+      <div class="flavor-row">
+        <div class="flavor-name"><i class="fa-solid fa-filter"></i><span>핸드드립<span class="coffee-type">선명한 산미와 향</span></span></div>
+        <div class="bar-group">
+          <div class="bar-item"><span class="bar-label">산미</span><div class="bar"><span style="width:80%"></span></div><span class="bar-score">4/5</span></div>
+          <div class="bar-item"><span class="bar-label">바디</span><div class="bar"><span style="width:40%"></span></div><span class="bar-score">2/5</span></div>
+          <div class="bar-item"><span class="bar-label">쓴맛</span><div class="bar"><span style="width:20%"></span></div><span class="bar-score">1/5</span></div>
+          <div class="bar-item"><span class="bar-label">단맛</span><div class="bar"><span style="width:60%"></span></div><span class="bar-score">3/5</span></div>
+        </div>
+      </div>
+      <div class="flavor-row">
+        <div class="flavor-name"><i class="fa-solid fa-snowflake"></i><span>콜드브루<span class="coffee-type">낮은 산미, 달콤함</span></span></div>
+        <div class="bar-group">
+          <div class="bar-item"><span class="bar-label">산미</span><div class="bar"><span style="width:20%"></span></div><span class="bar-score">1/5</span></div>
+          <div class="bar-item"><span class="bar-label">바디</span><div class="bar"><span style="width:80%"></span></div><span class="bar-score">4/5</span></div>
+          <div class="bar-item"><span class="bar-label">쓴맛</span><div class="bar"><span style="width:40%"></span></div><span class="bar-score">2/5</span></div>
+          <div class="bar-item"><span class="bar-label">단맛</span><div class="bar"><span style="width:60%"></span></div><span class="bar-score">3/5</span></div>
+        </div>
+      </div>
+      <p class="legend"><i class="fa-solid fa-circle-info"></i> 막대 길이는 맛의 강도(1~5점)를 나타냅니다. 위 수치는 설명을 위한 대략적인 기준입니다.</p>
     </div>
-  </article>
-
-  <!-- 요약 표 -->
-  <section class="summary" id="summary" aria-labelledby="summary-title">
-    <h2 id="summary-title"><i class="fa-solid fa-table-list"></i> 한눈에 보기</h2>
-    <table>
-      <thead>
-        <tr><th>주제</th><th>핵심 발견</th><th>발표 매체</th><th>발표 시점</th></tr>
-      </thead>
-      <tbody>
-        <tr><td><i class="fa-solid fa-dna"></i> 항암 면역</td><td>CARM1 억제로 수지상세포의 항원 제시 증가</td><td>Science</td><td>2026년 7월</td></tr>
-        <tr><td><i class="fa-solid fa-bone"></i> 인류 진화</td><td>Taung 아이 화석은 약 300만 년 전, 여러 계통 가능성 제기</td><td>npj Palaeoecosystems</td><td>2026년 11월</td></tr>
-        <tr><td><i class="fa-solid fa-hurricane"></i> 태풍 예보</td><td>AI 모델이 열대 저기압을 약 하루 먼저 예측</td><td>Nature</td><td>2026년 8월</td></tr>
-      </tbody>
-    </table>
   </section>
 
-  <div class="note" id="notes">
-    <i class="fa-solid fa-circle-exclamation"></i>
-    <div>
-      <strong>참고 사항</strong><br>
-      이 페이지의 설명은 논문 초록과 언론 보도, 연구기관 발표를 바탕으로 작성했습니다. 논문 전문을 직접 확인하지 않은 부분이 있으므로, 연구 수치나 결론을 인용하기 전에 반드시 원문을 확인하세요. 그림은 내용을 이해하기 위한 개념 모식도이며, 실제 실험 사진이나 데이터 그래프가 아닙니다.
+  <!-- 원두 산지 -->
+  <section id="beans" aria-labelledby="beans-title">
+    <div class="section-head">
+      <h2 id="beans-title"><i class="fa-solid fa-bean"></i> 원두 산지별 맛 특징</h2>
+      <p>원두는 재배 지역의 기후와 토양에 따라 향이 달라집니다. 대표적인 산지의 맛을 정리했습니다.</p>
     </div>
-  </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>산지</th><th>대표 향미</th><th>산미</th><th>바디</th><th>추천 추출</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><i class="fa-solid fa-location-dot"></i> 에티오피아</td><td>베리, 복숭아, 자스민 같은 과일 향과 꽃향</td><td>높음</td><td>가벼움</td><td>핸드드립</td></tr>
+          <tr><td><i class="fa-solid fa-location-dot"></i> 콜롬비아</td><td>캐러멜, 사과, 견과류의 균형 잡힌 단맛</td><td>중간</td><td>중간</td><td>드립, 아메리카노</td></tr>
+          <tr><td><i class="fa-solid fa-location-dot"></i> 브라질</td><td>고소한 견과, 초콜릿, 낮은 산미</td><td>낮음</td><td>묵직함</td><td>에스프레소, 라떼</td></tr>
+          <tr><td><i class="fa-solid fa-location-dot"></i> 과테말라</td><td>초콜릿, 스파이스, 달콤한 여운</td><td>중간</td><td>중간~높음</td><td>에스프레소, 드립</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><i class="fa-solid fa-circle-info"></i> 산지별 향미는 일반적인 특징이며, 농장과 가공 방식에 따라 차이가 큽니다.</p>
+  </section>
+
+  <!-- 메뉴 -->
+  <section id="menu" aria-labelledby="menu-title">
+    <div class="section-head">
+      <h2 id="menu-title"><i class="fa-solid fa-utensils"></i> 메뉴</h2>
+      <p>대표 음료 메뉴와 특징입니다.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>메뉴</th><th>설명</th><th>맛 특징</th><th>예시 가격</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><i class="fa-solid fa-fire"></i> 에스프레소</td><td>진한 샷 한 잔</td><td class="tag-cell"><i class="fa-solid fa-circle"></i>진하고 강함</td><td class="price">3,000원</td></tr>
+          <tr><td><i class="fa-solid fa-mug-hot"></i> 아메리카노 (ICE / HOT)</td><td>에스프레소 + 물</td><td class="tag-cell"><i class="fa-solid fa-circle"></i>깔끔함</td><td class="price">4,000원</td></tr>
+          <tr><td><i class="fa-solid fa-glass-water"></i> 카페라떼</td><td>에스프레소 + 스팀 우유</td><td class="tag-cell"><i class="fa-solid fa-circle"></i>부드럽고 고소함</td><td class="price">4,800원</td></tr>
+          <tr><td><i class="fa-solid fa-cloud"></i> 카푸치노</td><td>에스프레소 + 우유 + 거품</td><td class="tag-cell"><i class="fa-solid fa-circle"></i>풍성한 거품</td><td class="price">4,800원</td></tr>
+          <tr><td><i class="fa-solid fa-filter"></i> 핸드드립 (오늘의 원두)</td><td>필터로 천천히 추출</td><td class="tag-cell"><i class="fa-solid fa-circle"></i>선명한 산미와 향</td><td class="price">5,500원</td></tr>
+          <tr><td><i class="fa-solid fa-snowflake"></i> 콜드브루</td><td>12시간 이상 찬물 추출</td><td class="tag-cell"><i class="fa-solid fa-circle"></i>낮은 산미, 달콤함</td><td class="price">5,000원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><i class="fa-solid fa-circle-info"></i> 가격은 페이지 설명을 위한 예시이며, 실제 판매 가격과 무관합니다.</p>
+  </section>
+
+  <!-- 집에서 내리기 -->
+  <section id="tips" aria-labelledby="tips-title">
+    <div class="section-head">
+      <h2 id="tips-title"><i class="fa-solid fa-lightbulb"></i> 집에서 맛을 조절하는 방법</h2>
+      <p>추출 조건만 바꿔도 같은 원두에서 다른 맛을 얻을 수 있습니다.</p>
+    </div>
+    <div class="tips">
+      <div class="tip">
+        <i class="fa-solid fa-temperature-half"></i>
+        <h3>물 온도</h3>
+        <p>약 90~96°C 사이에서 맞춥니다. 높으면 쓴맛과 진함이, 낮으면 산미가 강해지는 경향이 있습니다.</p>
+      </div>
+      <div class="tip">
+        <i class="fa-solid fa-mill-sort"></i>
+        <h3>분쇄도</h3>
+        <p>곱게 갈수록 진하고 쓴맛이 강해지고, 굵게 갈수록 가볍고 산미가 살아납니다.</p>
+      </div>
+      <div class="tip">
+        <i class="fa-solid fa-scale-balanced"></i>
+        <h3>원두와 물의 비율</h3>
+        <p>보통 1:15~1:17(원두 : 물)에서 시작해 취향에 맞게 조절합니다.</p>
+      </div>
+      <div class="tip">
+        <i class="fa-solid fa-clock"></i>
+        <h3>추출 시간</h3>
+        <p>드립은 2~3분, 에스프레소는 25~30초가 기준입니다. 너무 길면 쓴맛이 올라옵니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="credits" aria-labelledby="credits-title">
+    <h2 id="credits-title"><i class="fa-solid fa-book-open"></i> 이미지 출처 및 라이선스</h2>
+    <ul>
+      <li>메인 사진 "Roasted coffee beans" · 작가 MarkSweep · 퍼블릭 도메인 · <a href="https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg" target="_blank" rel="noopener">Wikimedia Commons 원본</a></li>
+      <li>에스프레소 사진 "Gray espresso cup with amaretto" · 작가 Friedrich Haag · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Gray_espresso_cup_with_amaretto.jpg" target="_blank" rel="noopener">Wikimedia Commons 원본</a> (사진은 아마레토가 담긴 잔입니다)</li>
+      <li>아메리카노 사진 "A small cup of coffee" · 작가 Julius Schorzman · CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG" target="_blank" rel="noopener">Wikimedia Commons 원본</a></li>
+      <li>아이콘: Font Awesome Free (CC BY 4.0, 아이콘 글꼴 라이선스 SIL OFL 1.1)</li>
+    </ul>
+  </section>
 
 </main>
 
 <footer class="site-footer">
   <div class="inner">
-    최신 과학 읽기 · 아이콘: Font Awesome Free · 그림: 직접 제작한 SVG 모식도
+    <span>커피 가이드 · 정적 페이지</span>
+    <a href="science.html"><i class="fa-solid fa-flask"></i> 최신 과학 읽기 페이지 보기</a>
   </div>
 </footer>
 
